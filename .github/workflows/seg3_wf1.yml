@@ -8,4 +8,16 @@ jobs:
       - name: Welcome Step
         run: echo "Welcome to the very first workflow"
       - run: echo "second step in the wf"
+
         
+
+  job02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome Step
+        run: echo "Welcome to the very own workflow"
+      - name: check se installation
+        run: 
+          git --version
+          node --version
+          npm --version
