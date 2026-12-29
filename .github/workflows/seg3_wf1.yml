@@ -17,7 +17,7 @@ jobs:
       - name: Welcome Step
         run: echo "Welcome to the very own workflow"
       - name: check sw installations
-        run:
+        run: |
           git --version
           node --version
           npm --version
